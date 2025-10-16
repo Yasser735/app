@@ -1,0 +1,76 @@
+{
+  "summary": {
+    "total_tests": 11,
+    "passed_tests": 8,
+    "success_rate": 72.72727272727273,
+    "timestamp": "2025-10-16T08:56:39.170222"
+  },
+  "test_results": [
+    {
+      "test": "Admin Login",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T08:56:38.860849"
+    },
+    {
+      "test": "Token Extraction",
+      "success": true,
+      "details": "JWT token obtained successfully",
+      "timestamp": "2025-10-16T08:56:38.861359"
+    },
+    {
+      "test": "Admin Login (Invalid Credentials)",
+      "success": true,
+      "details": "Status: 401, Expected: 401",
+      "timestamp": "2025-10-16T08:56:38.899714"
+    },
+    {
+      "test": "Create Game (Unauthorized)",
+      "success": false,
+      "details": "Status: 403, Expected: 401, Response: {'detail': 'Not authenticated'}",
+      "timestamp": "2025-10-16T08:56:38.939253"
+    },
+    {
+      "test": "Get All Games (Unauthorized)",
+      "success": false,
+      "details": "Status: 403, Expected: 401, Response: {'detail': 'Not authenticated'}",
+      "timestamp": "2025-10-16T08:56:38.979754"
+    },
+    {
+      "test": "Create Game",
+      "success": false,
+      "details": "Status: 200, Expected: 201, Response: {'id': '6ff4cf26-9e8c-45dd-81d3-7ae187b02a67', 'name': 'Test Game', 'logoUrl': 'https://example.com/logo.jpg', 'bannerUrl': 'https://example.com/banner.jpg', 'description': 'This is a test game for API testing', 'downloadLink': 'https://example.com/download', 'status': 'draft', 'downloadCount': 0, 'createdAt': '2025-10-16T08:56:39.025963Z'}",
+      "timestamp": "2025-10-16T08:56:39.056088"
+    },
+    {
+      "test": "Get All Games (Admin)",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T08:56:39.097438"
+    },
+    {
+      "test": "Games List Validation",
+      "success": true,
+      "details": "Retrieved 1 games",
+      "timestamp": "2025-10-16T08:56:39.097979"
+    },
+    {
+      "test": "Get Published Games (Public)",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T08:56:39.132642"
+    },
+    {
+      "test": "Published Games Count",
+      "success": true,
+      "details": "Retrieved 0 published games",
+      "timestamp": "2025-10-16T08:56:39.133378"
+    },
+    {
+      "test": "Search Games",
+      "success": true,
+      "details": "Search query executed, status: 200",
+      "timestamp": "2025-10-16T08:56:39.169445"
+    }
+  ]
+}
